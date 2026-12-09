@@ -4,7 +4,7 @@ Teacher Giovanni Profeta
 
 
 # Project title
-Authors: [Author n. 1](https://github.com/giovannipro), [Author n. 2](https://github.com/giovannipro), [Author n. 3](https://github.com/giovannipro)
+Authors: Artem Starodubtsev, Mahdi Hamrouni, [Petar Neykov](https://github.com/peykoff)
 
 [Project title](https://dataviz-supsi.github.io/2024/template/)
 
